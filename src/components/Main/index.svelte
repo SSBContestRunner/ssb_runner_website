@@ -22,18 +22,18 @@
             alt="screenshot"
         />
         <div class="mb-4 md:mb-0 px-2 md:px-0">
-            <h1 class="text-3xl md:text-4xl lg:text-6xl font-semibold pb-4">
+            <h1 class="text-3xl md:text-4xl lg:text-6xl text-center md:text-left font-semibold pb-4">
                 {t("download_area-title")}
             </h1>
-            <div class="mb-8">
+            <div class="flex flex-col items-center md:items-start gap-4">
                 <span class="text-md md:text-2xl">{t("download_area-subtitle")}</span>
+                <button
+                    class="bg-primary-400 text-white px-4 py-2 rounded-md cursor-pointer
+                    hover:outline-2 outline-offset-1 outline-primary-400"
+                    onclick={() => toPage("download")}
+                    >{t("download_area-btn")}</button
+                >
             </div>
-            <button
-                class="bg-primary-400 text-white px-4 py-2 rounded-md cursor-pointer
-                hover:outline-2 outline-offset-1 outline-primary-400"
-                onclick={() => toPage("download")}
-                >{t("download_area-btn")}</button
-            >
         </div>
     </div>
 </section>
