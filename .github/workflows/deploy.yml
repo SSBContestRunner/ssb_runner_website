@@ -44,6 +44,7 @@ jobs:
       - name: Deploy files to server via rsync
         run: |
           rsync -avz --delete \
+            --exclude='download' \
             -e "ssh -p ${{ secrets.REMOTE_PORT }}" \
             ./dist/ \
             ${{ secrets.REMOTE_USER }}@${{ secrets.REMOTE_HOST }}:${{ secrets.REMOTE_PATH }}
