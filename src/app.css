@@ -1,5 +1,6 @@
 @import "tailwindcss";
 
 @theme {
-    --color-primary-400: oklch(0.6019 0.2096 257.07)
+    --color-primary-400: oklch(0.6019 0.2096 257.07);
+    --color-secondary-400: oklch(0.9019 0.1596 257.07);
 }

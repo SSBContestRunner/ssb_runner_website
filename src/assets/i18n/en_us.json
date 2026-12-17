@@ -3,6 +3,7 @@
         "website_title": "SSB Runner",
         "home_btn": "Home",
         "download_btn": "Download",
+        "webapp_link_name": "Web App",
         "github_btn": "GitHub"
     },
     "main": {
@@ -11,9 +12,10 @@
         "subtitle": "inspired by MorseRunner"
     },
     "download_area": {
-        "title": "Download Right Now",
-        "subtitle": "Click the button to proceed to download page",
-        "btn": "Download"
+        "title": "Start A Journey",
+        "subtitle": "You can download it for offline, or try Web App",
+        "btn_download": "Download",
+        "btn_webapp": "Try Web App"
     },
     "feature1": {
         "title": "Real Interference",

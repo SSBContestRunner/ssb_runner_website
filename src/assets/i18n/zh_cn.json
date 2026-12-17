@@ -3,6 +3,7 @@
         "website_title": "SSB Runner",
         "home_btn": "主页",
         "download_btn": "下载",
+        "webapp_link_name": "Web 应用",
         "github_btn": "GitHub"
     },
     "main": {
@@ -11,9 +12,10 @@
         "subtitle": "灵感来源于 MorseRunner"
     },
     "download_area": {
-        "title": "马上下载",
-        "subtitle": "点击“下载”按钮跳转到下载页面",
-        "btn": "下载"
+        "title": "开始旅程",
+        "subtitle": "你可以下载离线版本，也可以尝试 Web 应用",
+        "btn_download": "下载",
+        "btn_webapp": "尝试 Web 应用"
     },
     "feature1": {
         "title": "真实干扰",

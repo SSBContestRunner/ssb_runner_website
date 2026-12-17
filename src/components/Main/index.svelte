@@ -27,12 +27,20 @@
             </h1>
             <div class="flex flex-col items-center md:items-start gap-4">
                 <span class="text-md md:text-2xl">{t("download_area-subtitle")}</span>
+                <div class="flex gap-4">
                 <button
                     class="bg-primary-400 text-white px-4 py-2 rounded-md cursor-pointer
                     hover:outline-2 outline-offset-1 outline-primary-400"
                     onclick={() => toPage("download")}
-                    >{t("download_area-btn")}</button
+                    >{t("download_area-btn_download")}</button
                 >
+                <a
+                    class="bg-secondary-400 px-4 py-2 rounded-md cursor-pointer
+                    hover:outline-2 outline-offset-1 outline-secondary-400"
+                    href="https://app.ssbrunner.com" target="_blank"
+                    >{t("download_area-btn_webapp")}</a
+                >
+                </div>
             </div>
         </div>
     </div>

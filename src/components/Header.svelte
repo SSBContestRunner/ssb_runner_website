@@ -28,7 +28,7 @@
             <Logo />
             <h1 class="font-bold text-xl">{t('header-website_title')}</h1>
         </section>
-        <ul class="hidden md:flex gap-8">
+        <ul class="hidden md:flex gap-4">
             <li>
                 <button
                     class="h-full flex items-center cursor-pointer"
@@ -49,6 +49,16 @@
                     class="hover:underline cursor-pointer">{t('header-download_btn')}</button
                 >
             </li>
+            <li class="hover:underline">
+                    <a 
+                         href="https://app.ssbrunner.com"
+                         target="_blank"
+                         class="flex items-center"
+                    >
+                         {t('header-webapp_link_name')} <Linkarrow /></a
+                    >
+                </li>
+
             <li class="hover:underline">
                 <a
                     href="https://github.com/SSBContestRunner/ssb_contest_runner"
@@ -74,7 +84,7 @@
             </button>
             <ul
                 class="absolute z-10 bg-slate-900 top-[100%] right-0 rounded-md px-4 py-2
-                 divide-y-4 divide-transparent
+                 divide-y-4 divide-transparent whitespace-nowrap
                  {menuOpen ? 'block' : 'hidden'}"
             >
                 <li class={highlightStyle("home")}>
@@ -89,6 +99,15 @@
                         onclick={() => closeAndToPage("download")}
                         class="hover:underline text-xl cursor-pointer"
                         >{t('header-download_btn')}</button
+                    >
+                </li>
+                <li class="hover:underline">
+                    <a 
+                         href="https://app.ssbrunner.com"
+                         target="_blank"
+                         class="flex text-xl items-center"
+                    >
+                         {t('header-webapp_link_name')} <Linkarrow /></a
                     >
                 </li>
                 <li class="hover:underline">
